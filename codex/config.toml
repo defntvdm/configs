@@ -1,0 +1,25 @@
+# Portable settings for ~/.codex/config.toml (Codex CLI 0.172.0).
+# On a machine with an existing config, merge these keys into their sections.
+
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+plan_mode_reasoning_effort = "high"
+personality = "pragmatic"
+web_search = "cached"
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 20
+
+[features]
+tui_extensions_statusline = true
+login_shell_package_path = true
+memories = true
+prevent_idle_sleep = true
+multi_agent_v2 = true
+agent_message_board = true
+
+[tui]
+status_line = ["current-dir", "model-with-reasoning", "permissions", "context-used", "context-window-size"]
+theme = "catppuccin-macchiato"
+agents_overview_grouping = "project"
